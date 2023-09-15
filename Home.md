@@ -8,4 +8,4 @@
 1. Scrum Board
 1. Frontend Routes
 1. State Shapes
-1. Wireframes
+1. [Wireframes](https://github.com/shincheryn/cheritea/wiki/8.-Wireframes)
