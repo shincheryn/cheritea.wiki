@@ -1,4 +1,4 @@
-# Welcome to the cheritea wiki!
+# Welcome to the Cheritea wiki!
 
 ## Live Link:
 1. [Features List & MVPs](https://github.com/shincheryn/cheritea/wiki/1.-Features-List--&--MVP)
